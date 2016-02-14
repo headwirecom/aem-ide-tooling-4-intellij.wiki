@@ -4,6 +4,12 @@ This wiki page is here to share project related information and plugin versions.
 
 ### Releases
 
+**0.6.4-SNAPSHOT**: This releases contains the refactored Resource Change Command Factory which is made
+IDE independent. The UI and handling did not change.
+
+Release: [ZIP File of 0.6.4-SNAPSHOT on Dropbox](https://db.tt/YrAPXYLg)
+
+
 **0.6 Beta 3**: This releases focuses on the proper handling of Windows paths.
 
 Release: [ZIP File of 0.6 Beta 3 on Dropbox](https://db.tt/YnBztwUL)
