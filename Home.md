@@ -4,11 +4,11 @@ This wiki page is here to share project related information and plugin versions.
 
 ### Releases
 
-**0.6.4-SNAPSHOT**: This releases contains the refactored Resource Change Command Factory which is made
-IDE independent. The UI and handling did not change.
+**0.6.4.1-SNAPSHOT**: This releases contains the refactored Resource Change Command Factory which is made
+IDE independent. The UI and handling did not change. This release also contains a fix for mysterious failures to
+upload Renditions files.
 
-Release: [ZIP File of 0.6.4-SNAPSHOT on Dropbox](https://db.tt/YrAPXYLg)
-
+Release: [ZIP File of 0.6.4.1-SNAPSHOT on Dropbox](https://db.tt/GyApcbGY)
 
 **0.6 Beta 3**: This releases focuses on the proper handling of Windows paths.
 
