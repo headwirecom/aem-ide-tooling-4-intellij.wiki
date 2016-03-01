@@ -4,6 +4,12 @@ This wiki page is here to share project related information and plugin versions.
 
 ### Releases
 
+**0.6.4.2-SNAPSHOT**: This release contains a fix for the Maven Build execution for OSGi Bundles. Now the build
+                      is executed in the background and the action waits until it is finished before installing
+                      the OSGi Bundle in AEM.
+
+Release: [ZIP File of 0.6.4.2-SNAPSHOT on Dropbox](https://db.tt/Hai68gE1)
+
 **0.6.4.1-SNAPSHOT**: This releases contains the refactored Resource Change Command Factory which is made
 IDE independent. The UI and handling did not change. This release also contains a fix for mysterious failures to
 upload Renditions files.
