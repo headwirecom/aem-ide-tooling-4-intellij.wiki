@@ -11,6 +11,14 @@ For now this is just **an idea / prototype** and needs adjustments to work with 
 
 ### Releases
 
+**0.6.4.3-SNAPSHOT**: This release makes the deployment wait until the Maven Build for OSGi bundles is over.
+                      In addition the toolbar is locked while any action is executed so that background tasks
+                      like the Maven Build cannot be intercepted. Finally the build also addresses an issue
+                      with AEM DAM Workflows could interfere with deployments of DAM Assets. The plugin will
+                      place the push of the /renditions/original nodes to the end.
+
+Release: [ZIP File of 0.6.4.3-SNAPSHOT on Dropbox](https://db.tt/FxhLJtX9)
+
 **0.6.4.2-SNAPSHOT**: This release contains a fix for the Maven Build execution for OSGi Bundles. Now the build
                       is executed in the background and the action waits until it is finished before installing
                       the OSGi Bundle in AEM.
