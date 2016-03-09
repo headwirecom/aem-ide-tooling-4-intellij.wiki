@@ -10,6 +10,13 @@ The basic idea is that the server connection manager is using an abstract **Abst
 For now this is just **an idea / prototype** and needs adjustments to work with Eclipse but I hope it provides a guideline on how to proceed.
 
 ### Releases
+0.6.4.4-SNAPSHOT: Added support for non-Maven based project. In order to support these types of projects
+                  you need to use two facets. For OSGi modules you need to use the "Osmorc" plugin
+                  to setup the OSGi Facet and for Content Modules you need to setup the Sling Content
+                  Facet and specify the Content and META-INF root folder.
+                  For now only the IntelliJ Plugin Osmorc is supported for non-Maven OSGi bundles.
+
+Release: [ZIP File of 0.6.4.4-SNAPSHOT on Dropbox](https://db.tt/LCcINrp9)
 
 **0.6.4.3-SNAPSHOT**: This release makes the deployment wait until the Maven Build for OSGi bundles is over.
                       In addition the toolbar is locked while any action is executed so that background tasks
