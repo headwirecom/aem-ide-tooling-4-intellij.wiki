@@ -23,7 +23,7 @@ Release: [ZIP File of 0.6.4.6-SNAPSHOT on Dropbox](https://db.tt/wggQ1Yih)
                       There is also a fix for Maven modules where the Module Name and the Maven Artifact Id
                       did not match as it is now looking at the parent folder to find a match.
 
-Release: [ZIP File of 0.6.4.5-SNAPSHOT on Dropbox](https://db.tt/xtz012KS)
+Release: [ZIP File of 0.6.4.5-SNAPSHOT on Dropbox](https://db.tt/wggQ1Yih)
 
 **0.6.4.4-SNAPSHOT**: Added support for non-Maven based project. In order to support these types of projects
                       you need to use two facets. For OSGi modules you need to use the "Osmorc" plugin
