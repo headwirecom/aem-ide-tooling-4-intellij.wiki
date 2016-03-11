@@ -11,6 +11,12 @@ For now this is just **an idea / prototype** and needs adjustments to work with 
 
 ### Releases
 
+**0.6.4.6-SNAPSHOT**: Fixed an issue with the entire Module build which led to deadlocks. Also removed some
+                      debug statements that could disable the Plugin. For now the usage of non-Maven based
+                      project is discouraged as IntelliJ has no concept of a ZIP file based module.
+
+Release: [ZIP File of 0.6.4.6-SNAPSHOT on Dropbox](https://db.tt/wggQ1Yih)
+
 **0.6.4.5-SNAPSHOT**: Non-Maven OSGi modules should build now. There is a fix for any OSGi module as the
                       deployment of Maven OSGi modules failed silently to deploy. This is fixed and if the
                       build file is not present an alert is shown.
