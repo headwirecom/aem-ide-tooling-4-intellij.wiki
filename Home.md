@@ -4,7 +4,7 @@ This wiki page is here to share project related information and plugin versions.
 
 ### Branches
 
-The current branch is **server-connection-manager-revamp** where I tried to further separate the IntelliJ code from the AEM / Sling code. This was more difficult as the both types of code are intertwined and depend on each other. For now the code is working fine for IntelliJ / AEM-Sling but I did not try the same thing with Eclipse.
+The current branch is **all-action-in-the-backtroudn** where I tried to further separate the IntelliJ code from the AEM / Sling code. This was more difficult as the both types of code are intertwined and depend on each other. For now the code is working fine for IntelliJ / AEM-Sling but I did not try the same thing with Eclipse.
 
 The basic idea is that the server connection manager is using an abstract **AbstractDeploymentManager** which contains the AEM / Sling code. The IDE then must provide the implementation which contains the IDE specific code.
 For now this is just **an idea / prototype** and needs adjustments to work with Eclipse but I hope it provides a guideline on how to proceed.
