@@ -11,12 +11,18 @@ For now this is just **an idea / prototype** and needs adjustments to work with 
 
 ### Releases
 
+**0.6.4.8-SNAPSHOT**: Make it work with IntelliJ 2016.1.0. Added the cancel action to the toolbar
+                      to stop background actions. Fixed an issue with IntelliJ 14 which failed to find
+                      components / services if on application level.
+
+Release: [ZIP File of 0.6.4.8-SNAPSHOT on Dropbox](https://db.tt/7VmYoeCg)
+
 **0.6.4.7-SNAPSHOT**: All but Dialog Actions were move into the background which is done in the base
                       class so the Actions don't need to do anything special. Added a better way to
                       handle process indicators that also deals with no indicator and handles the nesting
                       easier as it automates the pops.
 
-Release: [ZIP File of 0.6.4.6-SNAPSHOT on Dropbox](https://db.tt/xnKGsnOy)
+Release: [ZIP File of 0.6.4.7-SNAPSHOT on Dropbox](https://db.tt/xnKGsnOy)
 
 **0.6.4.6-SNAPSHOT**: Fixed an issue with the entire Module build which led to deadlocks. Also removed some
                       debug statements that could disable the Plugin. For now the usage of non-Maven based
