@@ -11,18 +11,19 @@ For now this is just **an idea / prototype** and needs adjustments to work with 
 
 ### Releases
 
-**0.6.4.9**: Dropped the SNAPSHOT from the version. Started to work on a better Module handling to unify
-             all the various modules (IntelliJ Project Modules, Maven Project and Server Configuration Module).
-             Added to support an override of the Bundle Symbolic Name as Felix is renaming them sometimes and
+**0.6.4.9**: Dropped the SNAPSHOT from the version.  
+             Started to work on a better Module handling to unify
+             all the various modules (IntelliJ Project Modules, Maven Project and Server Configuration Module).  
+             Added to support for an override of the Bundle Symbolic Name as Felix is renaming them sometimes and
              porting all OSGi configuration for non-Maven OSGi bundles to the Facet to work with any OSGi
-             configurations and not just Osmorc. Made the Server Configuration Verification Action available
-             for any selected Server Configuration and let it run in the Foreground to allow
-             for user interactions.
+             configurations and not just Osmorc.  
+             Made the Server Configuration Verification Action available for any selected Server Configuration
+             and let it run in the Foreground to allow for user interactions.  
              Moving most of the static text into the Resource Bundle including Debug messages. Fixed an issue
-             with the Sling Module Builder which was renamed.
-             Fixed an issue where in the latest IntelliJ the Plugin Settings will not show in the settings.
-             Fixed an issue with the Debug Mode as it cannot run in the background.
-             Updated the Documentation to this release and added new topics like Sling Module Facets etc.
+             with the Sling Module Builder which was renamed.  
+             Fixed an issue where in the latest IntelliJ the Plugin Settings will not show in the settings.  
+             Fixed an issue with the Debug Mode as it cannot run in the background.  
+             Updated the Documentation to this release and added new topics like Sling Module Facets etc.  
 
 Release: [ZIP File of 0.6.4.9 on Dropbox](https://db.tt/4wmiiHKO)
 
