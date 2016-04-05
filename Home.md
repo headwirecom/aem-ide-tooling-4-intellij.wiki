@@ -4,10 +4,11 @@ This wiki page is here to share project related information and plugin versions.
 
 ### Branches
 
-The current branch is **all-action-in-the-background** where I tried to further separate the IntelliJ code from the AEM / Sling code. This was more difficult as the both types of code are intertwined and depend on each other. For now the code is working fine for IntelliJ / AEM-Sling but I did not try the same thing with Eclipse.
+The current branch is back to **master** with many bug fixes and an updated documentation. This release introduces the possibility to override the OSGi Symbolic Name as the Maven Felix Plugin sometimes messes up that name. With that it also supports non-Maven projects which work for OSGi bundles if a project is used that creates a Jar file in the output local. This was tested with JetBrains' **Osmorc** plugin. Keep in mind that content will be deployed but IntelliJ has no concept of a ZIP archive as output and so it will not create a Sling Package ZIP file.
 
-The basic idea is that the server connection manager is using an abstract **AbstractDeploymentManager** which contains the AEM / Sling code. The IDE then must provide the implementation which contains the IDE specific code.
-For now this is just **an idea / prototype** and needs adjustments to work with Eclipse but I hope it provides a guideline on how to proceed.
+### Support
+
+Please report any issues, feedback or enhancements in the **Issues** section. Until the final release the release number is included in the Plugin Name (AEM (0.6.4.9)). For now we do not have an automated testing in IntelliJ and with that things can easy get out whack due to our own development and sometimes because of new releases. 
 
 ### Releases
 
@@ -25,6 +26,8 @@ For now this is just **an idea / prototype** and needs adjustments to work with 
 * Fixed an issue where in the latest IntelliJ the Plugin Settings will not show in the settings.  
 * Fixed an issue with the Debug Mode as it cannot run in the background.  
 * Updated the Documentation to this release and added new topics like Sling Module Facets etc.  
+
+**Note**: I rebuild the plugin 4/5/2016 to correct the version number in the plugin's name and built from **master** branch.
 
 Release: [ZIP File of 0.6.4.9 on Dropbox](https://db.tt/4wmiiHKO)
 
