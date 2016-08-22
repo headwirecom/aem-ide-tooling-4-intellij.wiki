@@ -12,6 +12,15 @@ Please report any issues, feedback or enhancements in the **Issues** section. Un
 
 ### Releases
 
+**0.7.1**:
+* Fixed an issue where the Plugin tried to connect to the repository during incremental deployment even when the connection was stopped
+* Fixed an issue when the Plugin tried to compile even though there was not configuration (non AEM / Sling project)
+* Added the 'Filter is generated' flag to the Sling Module Facet. With that it is possible to verify a project without having a filter.xml file. It is important though that the filter.xml file is available in the designated META-INF/vault folder at the time of the deployment.
+
+**Attention**: there are method signature changes required by IntelliJ IDEA 2016.2.2. If you are using older version please report any issues regarding wrong method signatures.
+
+Release: [ZIP File of 0.7.1 on Dropbox](https://db.tt/UKbgQAAp)
+
 **0.7.0**:
 * Forced Deployment will Purge Cache first so that both have the same effect locally
 * Implemented Install Button in Server Configuration to install Support Bundle
