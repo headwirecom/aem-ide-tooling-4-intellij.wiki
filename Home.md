@@ -10,6 +10,8 @@ The current branch is back to **master** with many bug fixes and an updated docu
 
 Please report any issues, feedback or enhancements in the **Issues** section. Until the final release the release number is included in the Plugin Name (AEM (0.6.4.9)). For now we do not have an automated testing in IntelliJ and with that things can easy get out whack due to our own development and sometimes because of new releases. 
 
+Lately there are some issues reported that are hard to track down as Java / IntelliJ is cross platform. It would help if any reporter could attach the (last section of the) IntelliJ Log file (idea.log) to help us investigate the issue. This link shows how to [find the log file](https://intellij-support.jetbrains.com/hc/en-us/articles/207241085-Locating-IDE-log-files).
+
 ### Releases
 
 **0.7.1**:
