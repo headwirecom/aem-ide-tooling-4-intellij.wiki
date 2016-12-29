@@ -14,11 +14,11 @@ Lately there are some issues reported that are hard to track down as Java / Inte
 
 ### Releases
 
-**0.7.2-beta2**:
-* If a project is started with a Run / Debug Connection it can lead to a deadlock. As a short time fix this release has that disabled so that you can open the project but you have to **manually start** the connection afterwards.
+**0.7.2**:
+* If a project is started with a Run / Debug Connection deadlock is fixed and so the automatic start of a connection at project load can be used again.
 * A fix for an issues related to a Class Not Found Exception for the ConsoleLog.
 
-Release: [ZIP File of 0.7.2-beta2 on Dropbox](https://db.tt/Q7a1KSlE)
+Release: [ZIP File of 0.7.2 on Dropbox](https://db.tt/6NgTY7cQUs)
 
 **0.7.1**:
 * Fixed an issue where the Plugin tried to connect to the repository during incremental deployment even when the connection was stopped
