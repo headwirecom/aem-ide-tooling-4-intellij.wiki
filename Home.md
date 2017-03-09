@@ -1,6 +1,6 @@
 ## Welcome to the AEM Tooling for IntelliJ IDEA Plugin Wiki
 
-This wiki page is here to share project related information and plugin versions.
+This wiki page is here to share project related information and plugin versions.For the documentation on how to use this plugin please visit [docs](https://github.com/headwirecom/aem-ide-tooling-4-intellij/blob/master/documenation/AEM%20Tooling%20Plugin%20for%20IntelliJ%20IDEA.md)
 
 ### Branches
 
