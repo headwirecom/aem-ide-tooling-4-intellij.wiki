@@ -6,7 +6,7 @@ This wiki page is here to share project related information and plugin versions.
 
 * **master**: the code base of the latest full release
 * **develop**: the code base of the next release
-* **feature/issue-<issue number>**: the code base of a particular issue. After testing and closing of the issue this will be merged into **develop** branch
+* **feature/issue-&lt;issue number>**: the code base of a particular issue. After testing and closing of the issue this will be merged into **develop** branch
 
 ### Support
 
